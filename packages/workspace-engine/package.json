@@ -11,6 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@api-lab/auth-engine": "*",
     "@api-lab/shared": "*",
     "zod": "^3.23.8"
   },
