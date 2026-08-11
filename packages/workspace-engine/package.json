@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@api-lab/auth-engine": "*",
+    "@api-lab/runner-engine": "*",
     "@api-lab/shared": "*",
     "@api-lab/test-engine": "*",
     "zod": "^3.23.8"
