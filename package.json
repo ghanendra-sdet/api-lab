@@ -15,5 +15,10 @@
     "test": "npm run test --workspace=packages/request-engine && npm run test --workspace=packages/auth-engine && npm run test --workspace=packages/environment-engine && npm run test --workspace=packages/workspace-engine && npm run test --workspace=packages/collection-format && npm run test --workspace=packages/test-engine && npm run test --workspace=packages/script-engine && npm run test --workspace=packages/runner-engine && npm run test --workspace=packages/mock-engine && npm run test --workspace=packages/performance-engine && npm run test --workspace=packages/contract-engine && npm run test --workspace=packages/security-engine && npm run test --workspace=packages/documentation-engine && npm run test --workspace=apps/mock-server && npm run test --workspace=apps/performance-worker && npm run test --workspace=apps/web",
     "test:e2e": "npm run test:e2e --workspace=apps/web",
     "dev:performance-worker": "npm run dev --workspace=apps/performance-worker"
+  },
+  "overrides": {
+    "monaco-editor": {
+      "dompurify": "3.5.2"
+    }
   }
 }
