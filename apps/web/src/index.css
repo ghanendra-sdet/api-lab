@@ -100,3 +100,14 @@ html.theme-red .border-blue-500 {
 html.theme-red :focus-visible {
   outline-color: rgb(239, 68, 68) !important;
 }
+
+/* Dark-theme contrast (WCAG AA): the light-theme method colours and neutral-500
+   fall below 4.5:1 on the near-black surfaces, so lift them in dark mode only. */
+html.dark .text-neutral-500 { color: #9a9a9a; }
+html.dark .text-method-get { color: #4cc16a; }
+html.dark .text-method-post { color: #e8a400; }
+html.dark .text-method-put { color: #5aa9f0; }
+html.dark .text-method-patch { color: #d07be3; }
+html.dark .text-method-delete { color: #ff7b7b; }
+html.dark .text-method-head,
+html.dark .text-method-options { color: #adb5bd; }
