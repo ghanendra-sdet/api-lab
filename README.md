@@ -80,7 +80,6 @@ See [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) for production deployment instruc
 | [`docs/ROADMAP.md`](docs/ROADMAP.md) | Milestone-by-milestone build plan |
 | [`docs/SECURITY.md`](docs/SECURITY.md) | Security model: script execution, untrusted documents, ReDoS defences, generated-documentation escaping and redaction, and the scope boundary for security testing |
 | [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) | Production deployment, build commands, browser support, and known limitations |
-| [`CLAUDE.md`](CLAUDE.md) | Engineering principles and workflow for AI-assisted development on this repo |
 
 ## Development Status
 
